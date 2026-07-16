@@ -108,11 +108,19 @@ export const About = () => {
                 <span className="font-medium text-violet-400">
                   aspiring Data Analyst
                 </span>{" "}
-                and graduating Bachelor of Science in Computer Science student, expected
-                to earn{" "}
+                with a degree in{" "}
+                <span className="font-medium text-violet-400">
+                  Bachelor of Science in Computer Science
+                </span>
+                , earned with{" "}
                 <span className="font-medium text-violet-400">
                   Academic Distinction
-                </span>.
+                </span>{" "}
+                and an overall{" "}
+                <span className="font-medium text-violet-400">
+                  GWA of 1.34
+                </span>
+                .
               </p>
 
               <p>
